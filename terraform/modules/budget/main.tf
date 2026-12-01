@@ -2,7 +2,7 @@ resource "oci_budget_budget" "monthly" {
   compartment_id                        = var.compartment_ocid
   amount                                = var.amount
   reset_period                          = "MONTHLY"
-  target_compartment_id                 = var.target_compartment_ocid
+  targets                               = [var.target_compartment_ocid]
   display_name                          = var.display_name
   description                           = "Monthly spend guardrail with actual and forecast alerts"
   budget_processing_period_start_offset = 10
