@@ -9,7 +9,7 @@ resource "oci_events_rule" "budget_alert" {
   })
 
   actions {
-    actions {
+    action {
       action_type = "FAAS"
       is_enabled  = true
       function_id = var.function_id
